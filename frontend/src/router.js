@@ -85,6 +85,11 @@ const routes = [
     component: () => import('@/pages/CallLogs.vue'),
   },
   {
+    path: '/travel-packages',
+    name: 'Travel Packages',
+    component: () => import('@/pages/TravelPackages.vue'),
+  },
+  {
     path: '/calendar',
     name: 'Calendar',
     component: () => import('@/pages/Calendar.vue'),

@@ -172,6 +172,7 @@ import PhoneIcon from '@/components/Icons/PhoneIcon.vue'
 import CollapseSidebar from '@/components/Icons/CollapseSidebar.vue'
 import NotificationsIcon from '@/components/Icons/NotificationsIcon.vue'
 import HelpIcon from '@/components/Icons/HelpIcon.vue'
+import TravelPackageIcon from '@/components/Icons/TravelPackageIcon.vue'
 import SidebarLink from '@/components/SidebarLink.vue'
 import Notifications from '@/components/Notifications.vue'
 import Settings from '@/components/Settings/Settings.vue'
@@ -253,6 +254,11 @@ const links = [
     label: 'Calendar',
     icon: CalendarIcon,
     to: 'Calendar',
+  },
+  {
+    label: 'Travel Packages',
+    icon: TravelPackageIcon,
+    to: 'Travel Packages',
   },
   {
     label: 'Call Logs',
