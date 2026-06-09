@@ -85,9 +85,16 @@ const routes = [
     component: () => import('@/pages/CallLogs.vue'),
   },
   {
-    path: '/travel-packages',
+    alias: '/travel-packages',
+    path: '/travel-packages/view/:viewType?',
     name: 'Travel Packages',
     component: () => import('@/pages/TravelPackages.vue'),
+  },
+  {
+    path: '/travel-packages/:packageId',
+    name: 'TravelPackage',
+    component: () => import('@/pages/TravelPackage.vue'),
+    props: true,
   },
   {
     path: '/calendar',
@@ -193,6 +200,7 @@ router.beforeEach(async (to, from, next) => {
       'Notes',
       'Tasks',
       'Call Logs',
+      'Travel Packages',
     ].includes(to.name) &&
     !to.query?.view
   ) {
@@ -211,6 +219,7 @@ router.beforeEach(async (to, from, next) => {
         Notes: 'FCRM Note',
         Tasks: 'CRM Task',
         'Call Logs': 'CRM Call Log',
+        'Travel Packages': 'Travel Package',
       }
 
       const doctype = doctypeMap[to.name]

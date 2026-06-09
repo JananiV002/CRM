@@ -268,7 +268,7 @@ export function useDocument(doctype, docname, resourceOverrides = {}) {
   }
 
   async function triggerOnChange(fieldname, _value, row) {
-    const value = sanitizeText(_value)
+    const value = typeof _value === 'string' ? sanitizeText(_value) : _value
     let oldValue = null
     if (row) {
       oldValue = row[fieldname]
