@@ -506,7 +506,7 @@ const field = computed(() => {
 
   let _field = {
     ...field,
-    filters: parseLinkFilters(field.link_filters),
+    filters: overrides?.filters !== undefined ? overrides.filters : parseLinkFilters(field.link_filters),
     placeholder: field.placeholder || field.label,
     display_via_depends_on: displayViaDependsOn,
     mandatory_via_depends_on: evaluateDependsOnValue(
